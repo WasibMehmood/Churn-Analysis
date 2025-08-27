@@ -1,0 +1,53 @@
+Churn Overview
+
+1)What is the overall churn rate?
+
+2)How many customers stayed vs. churned?
+
+Demographic Insights
+
+1)Does churn differ by gender?
+
+2)Do senior citizens churn more than younger customers?
+
+3)Does having a partner or dependents reduce churn?
+
+Tenure & Loyalty
+
+1)What is churn rate across tenure groups (0–1 year, 1–2 years, …)?
+
+2)How does churn vary between short-term and long-term customers?
+
+Services & Products
+
+1)Which Internet Service type (DSL, Fiber optic, None) has the highest churn?
+
+2)Do customers with multiple services churn less than single-service customers?
+
+3)Which add-on services (Tech Support, Online Security, etc.) reduce churn?
+
+Contracts & Billing
+
+1)Which contract type (Month-to-month, One year, Two year) has the highest churn?
+
+2)Does paperless billing impact churn?
+
+3)Which payment method is linked to highest churn (Credit Card, Bank Transfer, Electronic Check, etc.)?
+
+Financial Insights
+
+1)How does average MonthlyCharges differ between churned vs. retained customers?
+
+2)What is the total revenue lost due to churn?
+
+3)Do customers with higher TotalCharges churn more or less?
+
+Combined Insights
+
+1)Which customer segment (e.g., Fiber optic + Month-to-month + Electronic Check) has the highest churn?
+
+2)What combination of services is most common among churned customers?
+
+3)Do high-paying loyal customers (long tenure, high TotalCharges) still churn?
+
+4)Can we identify the “at-risk” profile of a customer most likely to churn?
