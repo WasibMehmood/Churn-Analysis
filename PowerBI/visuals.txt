@@ -1,0 +1,55 @@
+📊 Dashboard 1: Customer Profile & Financial Impact
+
+👉 Goal: Show who churns and how much money is lost
+
+Layout
+
+Top Row (KPIs)
+
+Overall Churn Rate (%)
+
+Revenue Lost due to Churn ($)
+
+Avg. Monthly Charges (Churned vs Retained)
+
+Middle Row (Demographics)
+
+Churn by Gender (Donut Chart)
+
+Churn by Senior Citizens (Bar Chart: Senior vs Non-Senior)
+
+Churn by Tenure Groups (Area Chart: Churn % across tenure)
+
+Bottom Row (High-Value Customers)
+
+Scatter Plot: Tenure vs TotalCharges (colored by Churn)
+
+Add filter for High-Value Churners (using DAX flag)
+
+📊 Dashboard 2: Churn by Services & Contracts
+
+👉 Goal: Show what services/contracts are driving churn
+
+Layout
+
+Top Row (Service Overview)
+
+Stacked Bar: Fiber vs DSL vs No Internet (Retained vs Churned)
+
+Bar Chart: Add-on Services (Tech Support, Online Security, etc.) vs Churn %
+
+Multi vs Single Service (Bar or Donut chart)
+
+Middle Row (Contracts & Billing)
+
+Bar Chart: Churn by Contract Type (Month-to-Month, 1 Year, 2 Year)
+
+Bar Chart: Churn by Paperless Billing (Yes/No)
+
+Bar Chart: Churn by Payment Method (Electronic Check, Bank Transfer, etc.)
+
+Bottom Row (Segment Analysis)
+
+Heatmap or Matrix: Customer Segment (e.g., Fiber optic + Month-to-Month + Electronic Check) vs Churn %
+
+Table: Top 10 “At-Risk” Customer Profiles
